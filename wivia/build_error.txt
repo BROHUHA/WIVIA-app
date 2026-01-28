@@ -1,0 +1,25 @@
+
+Running Gradle task 'assembleRelease'...                        
+lib/screens/send_screen.dart:61:40: Error: The setter 'arguments' isn't defined for the class 'RouteSettings'.
+ - 'RouteSettings' is from 'package:flutter/src/widgets/navigator.dart' ('/C:/dev/flutter/packages/flutter/lib/src/widgets/navigator.dart').
+Try correcting the name to the name of an existing setter, or defining a setter or field named 'arguments'.
+      ModalRoute.of(context)?.settings.arguments = null;
+                                       ^^^^^^^^^
+Target kernel_snapshot_program failed: Exception
+
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileFlutterBuildRelease'.
+> Process 'command 'C:\dev\flutter\bin\flutter.bat'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 21s
+Running Gradle task 'assembleRelease'...                           23.1s
+Gradle task assembleRelease failed with exit code 1
